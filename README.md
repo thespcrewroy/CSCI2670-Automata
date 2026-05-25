@@ -1,1 +1,1 @@
-# CSCI2670-Automata
+# Discrete Math & Automata
